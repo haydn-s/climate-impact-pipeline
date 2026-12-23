@@ -266,7 +266,6 @@ That turns the table above into measured numbers. It's listed as a stretch task 
 │   ├── workflows/ci.yml     # CI checks run on every PR
 │   ├── rulesets/            # Branch protection for main, kept as code
 │   ├── CODEOWNERS           # Auto-requests partner review on every PR
-│   ├── dependabot.yml       # Weekly dependency update PRs
 │   └── pull_request_template.md
 ├── shared/                  # Used by both pipelines and the API
 │   ├── config.py            # Load + validate config files (extends:, --set overrides)
@@ -856,7 +855,7 @@ We check for leaked credentials (cloud keys, W&B API keys, tokens) at several po
 
 ### Dependency updates
 
-[Dependabot](.github/dependabot.yml) opens weekly PRs that update pip packages, the Docker base image (patch versions only, so it stays on PyDev's Python), GitHub Actions, and pre-commit hooks, plus PRs for security fixes. They go through the same CI and review as any other PR.
+Nothing opens update PRs automatically. Check for updates to pip packages, the Docker base image (patch versions only, so it stays on PyDev's Python), GitHub Actions, and pre-commit hooks by hand, and send them through the same CI and review as any other PR.
 
 ### Planned tooling
 
