@@ -4,7 +4,7 @@
 # Kept separate from the root requirements.txt on purpose: the API's Docker image
 # installs only that file, and CI adds requirements/dev.txt, so torch and
 # tensorflow (several GB) stay out. See README > Requirements files.
-# Versions are pinned for reproducibility, and Dependabot proposes updates weekly.
+# Versions are pinned for reproducibility. Update them by hand.
 # Mac users: torch 2.12+ needs macOS 14 or newer.
 
 -r dev.txt                  # pre-commit, pytest, httpx2

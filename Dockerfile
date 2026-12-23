@@ -9,7 +9,7 @@
 #   make docker-build
 # (docker buildx build --platform linux/amd64 --provenance=false --sbom=false ...)
 
-# Python matches PyDev and CI (3.12). Dependabot proposes patch updates only;
+# Python matches PyDev and CI (3.12). Take patch updates only;
 # move all three to a new minor version together, once its wheels exist.
 FROM python:3.12.15-slim
 

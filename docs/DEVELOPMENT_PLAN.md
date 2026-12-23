@@ -253,7 +253,7 @@ docs/readme-results
 - Keep PRs small, ideally reviewable in under 15 minutes
 - CODEOWNERS automatically requests your partner's review. Branch protection on `main` requires **1 approval** and a green **CI passed** check before merging. New pushes dismiss earlier approvals
 - **Squash and merge** is the only option. The PR title becomes the commit on `main`, and the branch is deleted automatically
-- Dependabot PRs (weekly) need a review too. Skim the changelog, and merge if CI is green
+- Dependency updates are made by hand and need a review too. Skim the changelog, and merge if CI is green
 
 **CI grows with the project.** Add jobs to [`.github/workflows/ci.yml`](../.github/workflows/ci.yml) as each phase lands, and list each one under `ci-passed.needs`. Branch protection only requires the `CI passed` gate, so it never needs updating:
 
